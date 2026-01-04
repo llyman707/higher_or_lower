@@ -5,7 +5,7 @@
 # while loop if user got correct answer continue playing, else end game
 # count score based on how many loops and print final score at end game
 # making account at position B become the next account at position A
-from art import logo
+from art import logo, vs
 from game_data import data
 import random
 
@@ -18,6 +18,7 @@ def game():
     b = random.choice(data)
     while continue_game:  
         print(a['name'])
+        print(vs)
         print(b['name'])    
         guess = input("Who has more followers? Type 'A' or 'B': ")
         
